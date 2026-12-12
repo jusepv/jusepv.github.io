@@ -1,19 +1,19 @@
 # Basic Information 
 title: Juseong Jin
-position: AI Engineer 
-affiliation: Hanwha Systems
+position: AI Engineer
+affiliation: Hanwha Systems / ICT
 email: jinjs0704@gmail.com
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Juseong Jin, AI engineer, AI systems
+description: Juseong Jin is an AI engineer at Hanwha Systems / ICT with experience in AI research, data engineering, agentic systems, and software development.
+canonical: https://jusepv.github.io/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
 
-cv_link: assets/files/CV_resume_260308.pdf
+cv_link: assets/files/CV_resume_261212.pdf
 linkedin: https://www.linkedin.com/in/juseong-jin-284943205/
 # github_link: https://github.com/jusepv
 

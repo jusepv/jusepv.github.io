@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
-    <title>{{ site.title }} | {{site.affiliation}}</title>
+    <title>{{ site.title }} | {{ site.position }}</title>
 
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -33,6 +33,7 @@
     <link rel="stylesheet" href="./assets/css/style-no-dark-mode.css">
     <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
     {% endif %}
+    <link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}">
 
   </head>
   <body>
@@ -40,7 +41,7 @@
       <header>
         
         {% if site.avatar %}
-        <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
+        <div class="image avatar"><img src="{{ site.avatar }}" alt="{{ site.title }}" /></div>
         {% endif %}
 
         <h1>{{ site.title }}</h1>
@@ -50,7 +51,11 @@
         <br>
         {% endif %}
         {% if site.affiliation %}
-        <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>{{ site.affiliation }}</autocolor></a>
+        {% if site.affiliation_link %}
+        <a href="{{ site.affiliation_link }}" rel="noopener">{{ site.affiliation }}</a>
+        {% else %}
+        <span>{{ site.affiliation }}</span>
+        {% endif %}
         <br>
         {% endif %}
         {% if site.email %}
@@ -67,8 +72,8 @@
         {% endif %}
 
         {% if site.cv_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.cv_link }}">
-          <i class="ai ai-cv" style="font-size:1.3rem;"></i>
+        <a style="margin: 0 5px 0 0" href="{{ site.cv_link | relative_url }}" aria-label="CV (PDF)" title="CV (PDF)">
+          <i class="ai ai-cv" style="font-size:1.3rem;" aria-hidden="true"></i>
         </a>
         {% endif %}
 
@@ -79,7 +84,7 @@
         {% endif %}
 
         {% if site.linkedin %}
-        <a style="margin: 0 5px 0 0" href="{{ site.linkedin }}">
+        <a style="margin: 0 5px 0 0" href="{{ site.linkedin }}" aria-label="LinkedIn">
           <i class="fab fa-linkedin"></i>
         </a>
         {% endif %}
@@ -93,7 +98,17 @@
         <br>
 
       </header>
-      <section>
+      <section role="main" class="homepage-content">
+
+      <nav class="section-nav" aria-label="Page sections">
+        <a href="#about-me">About Me</a>
+        <a href="#work-experience">Work Experience</a>
+        <a href="#education">Education</a>
+        <a href="#technical-expertise">Technical Expertise</a>
+        <a href="#research-projects">Research Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#patents">Patents</a>
+      </nav>
 
       {{ content }}
 

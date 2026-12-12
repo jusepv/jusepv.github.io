@@ -2,8 +2,7 @@ main:
   - title: "MedARC: Medical Agents Reasoning via Reinforcement Collaboration"    
     image: ./assets/img/arc3.png
     notes:
-      - "Developed a self-organizing multi-agent framework to enhance reasoning in medical vision-language models."
-      - "Applied proximal policy optimization to dynamically optimize multi-agent collaboration."
+      - "Developed a self-organizing framework that uses proximal policy optimization to improve how agents collaborate on medical visual reasoning tasks."
   - title: "Surgical-LLaVA: Toward Surgical Scenario Understanding via Large Language and Vision Models"
     # authors: <strong>J. Jin</strong>, C.W Jeong
     # conference_short: NeurIPS workshop
@@ -11,9 +10,8 @@ main:
     pdf: https://arxiv.org/abs/2410.09750
     # code: https://github.com/MrGiovanni/ContinualLearning
     # bibtex: https://bib.yliu.me/MICCAI23.txt
-    notes: |
-      Constructed instruction-following data for surgical VQA captions using GPT-3.5, and fine-tuned a
-      vision-language model based on LLaVA to specialize in surgical domain.
+    notes:
+      - "Created instruction-following data for surgical visual question answering with GPT-3.5, then used it to fine-tune LLaVA for surgical scenarios."
     image: ./assets/img/surgical_llava_instruction.png
 
   # - title: "Urology Data Mart Construction and Dashboard Website Development"
@@ -36,13 +34,11 @@ main:
     # code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
     # page: https://class-il.mpi-inf.mpg.de/mnemonics/
     # notes: Oral Presentation
-    notes: 
-      - "Collaborated with ETRI, developed vison module for robotic arm object grasping."
-      - "Applied contrastive learning and adversarial training to bridge the domain gap between real and synthetic environments, improving 6DoF pose estimation performance."
+    notes:
+      - "Worked with ETRI on a vision module for robotic grasping, using contrastive learning and adversarial training to bridge the synthetic-to-real gap in 6DoF pose estimation."
     image: ./assets/img/dapo.png
 
   - title: "Multi-modal survival scoring system of clear cell renal cell carcinoma"
     image: ./assets/img/deeprcs.png
-    notes: 
-      - "Develop a multimodal survival prediction model integrating clinical variables and histopathology features via cross-attention."
-      - "Outperform Cox and other machine-learning models while enabling refined risk stratification beyond KEYNOTE-564 criteria."
+    notes:
+      - "Built a survival model that combines clinical variables and histopathology features via cross-attention. It outperformed Cox and other baselines and refined risk stratification beyond KEYNOTE-564 criteria."
